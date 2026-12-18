@@ -15,7 +15,7 @@ The frozen NASA benchmark is complete across **78 channels and 100 labelled even
 - [NASA benchmark and follow-up results](reports/nasa-results.md)
 - [Reproduce the NASA experiments and resume the residual screen](docs/nasa-follow-up-experiments.md)
 - [Residual screen checkpoint](reports/residual-screen-checkpoint.json), audited through **30 of 78 channels**
-- [Independent ESA Mission1 pilot](experiments/esa_mission1/README.md), with synthetic checks complete and real-data evaluation pending
+- [ESA Mission 1 pilot setup](experiments/esa_mission1/README.md) and [held-out replay results](experiments/esa/esa-run/test-summary.json)
 
 The sections below document the original P‑1 pilot and data intake.
 
