@@ -119,6 +119,8 @@ python scripts/replay_p1.py --archive kaggle.zip --manifest intake-replay.json -
 | [Independent Mission 2 transfer](experiments/esa/esa-mission2/summary.json) | Both paging policies met the yearly paging budget. The detector missed the single eligible incident and its four channel-events. |
 | [Mission 2 native-range development trial](experiments/esa/esa-m2-diagnosis/range-trial/summary.json) | Hourly native range generated 333 test episodes and detected no channel-events. |
 
+See the [seven-day investigation record experiment](experiments/esa/bounded-investigation/README.md) for the capped record replay and reproduction commands.
+
 The ESA directories contain the experiment scripts, frozen settings and compact reports. Mission 1 paging parameters were selected on 2009–2013 development data. Mission 2 held-out results are independent of that selection. Follow-up diagnosis on the same Mission 2 incident is exploratory.
 
 ### Reproduce the ESA experiments
