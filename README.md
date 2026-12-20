@@ -13,6 +13,7 @@ A replay study using telemetry from NASA’s **SMAP satellite** and the **Curios
 The frozen NASA benchmark is complete across **78 channels and 100 labelled events**. The direct LSTM detected **90 events** and raised **2,148 unmatched alarm episodes**. The persistence baseline detected **78 events** with **1,401 unmatched alarms**, so the LSTM missed the overall criterion of improving detection without increasing alarms.
 
 - [NASA benchmark and follow-up results](reports/nasa-results.md)
+- [NASA sustained records and paging development replay](experiments/nasa/paging-review/README.md)
 - [Reproduce the NASA experiments and resume the residual screen](docs/nasa-follow-up-experiments.md)
 - [Residual screen checkpoint](reports/residual-screen-checkpoint.json), audited through **30 of 78 channels**
 - [ESA Mission 1 pilot setup](experiments/esa_mission1/README.md) and [held-out replay results](experiments/esa/esa-run/test-summary.json)
