@@ -13,9 +13,10 @@ A replay study using telemetry from NASA’s **SMAP satellite** and the **Curios
 The frozen NASA benchmark is complete across **78 channels and 100 labelled events**. The direct LSTM detected **90 events** and raised **2,148 unmatched alarm episodes**. The persistence baseline detected **78 events** with **1,401 unmatched alarms**, so the LSTM missed the overall criterion of improving detection without increasing alarms.
 
 - [NASA benchmark and follow-up results](reports/nasa-results.md)
+- [NASA sustained records and paging development replay](experiments/nasa/paging-review/README.md)
 - [Reproduce the NASA experiments and resume the residual screen](docs/nasa-follow-up-experiments.md)
 - [Residual screen checkpoint](reports/residual-screen-checkpoint.json), audited through **30 of 78 channels**
-- [Independent ESA Mission1 pilot](experiments/esa_mission1/README.md), with synthetic checks complete and real-data evaluation pending
+- [ESA Mission 1 pilot setup](experiments/esa_mission1/README.md) and [held-out replay results](experiments/esa/esa-run/test-summary.json)
 
 The sections below document the original P‑1 pilot and data intake.
 
@@ -118,6 +119,8 @@ python scripts/replay_p1.py --archive kaggle.zip --manifest intake-replay.json -
 | [Mission ticket escalation](experiments/esa/esa-ticket/k3w6/comparison.json) | The selected rule detected 3/3 incidents by page and stayed within the paging budget in each development year. |
 | [Independent Mission 2 transfer](experiments/esa/esa-mission2/summary.json) | Both paging policies met the yearly paging budget. The detector missed the single eligible incident and its four channel-events. |
 | [Mission 2 native-range development trial](experiments/esa/esa-m2-diagnosis/range-trial/summary.json) | Hourly native range generated 333 test episodes and detected no channel-events. |
+
+See the [seven-day investigation record experiment](experiments/esa/bounded-investigation/README.md) for the capped record replay and reproduction commands.
 
 The ESA directories contain the experiment scripts, frozen settings and compact reports. Mission 1 paging parameters were selected on 2009–2013 development data. Mission 2 held-out results are independent of that selection. Follow-up diagnosis on the same Mission 2 incident is exploratory.
 
